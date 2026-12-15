@@ -34,7 +34,7 @@ This folder contains five prompt engineering case studies (original weak prompt,
 ## Supporting Evidence PDFs
 - [`Audit__Support_Desk_Prompt_Comparison.pdf`](Audit__Support_Desk_Prompt_Comparison.pdf)
 - [`HALLUCINATION.pdf`](HALLUCINATION.pdf)
-- [`Token_Calculation (1).pdf`](Token_Calculation%20(1).pdf)
+- [`Token_Calculation (1).pdf`](Token_Calculation%20%281%29.pdf)
 - [`json format.pdf`](json%20format.pdf)
 - [`mini_project_version_1_prompt.pdf`](mini_project_version_1_prompt.pdf)
 - [`task decomposition.pdf`](task%20decomposition.pdf)
